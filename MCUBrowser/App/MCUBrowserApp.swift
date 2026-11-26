@@ -11,8 +11,8 @@ struct MCUBrowserApp: App {
             RootView()
                 .environmentObject(policyStore)
                 .environmentObject(captureMonitor)
-                .onChange(of: scenePhase) { phase in
-                    handleScenePhase(phase)
+                .onChange(of: scenePhase) { _, newPhase in
+                    handleScenePhase(newPhase)
                 }
         }
     }
