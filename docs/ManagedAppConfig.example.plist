@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Example Managed App Configuration pushed by your MDM (Jamf, Intune,
+  Workspace ONE, Kandji, ...). Every key is optional; omitted keys keep
+  the app's restrictive default. See MCUBrowser/Policy/ManagedConfiguration.swift.
+-->
+<plist version="1.0">
+<dict>
+    <key>homeURL</key>
+    <string>https://intranet.example.com</string>
+
+    <key>allowedHosts</key>
+    <array>
+        <string>example.com</string>
+        <string>sharepoint.com</string>
+    </array>
+
+    <key>blockDownloads</key>
+    <true/>
+    <key>blockScreenCapture</key>
+    <true/>
+    <key>blockCopy</key>
+    <true/>
+    <key>blockPrinting</key>
+    <true/>
+    <key>blockExternalApps</key>
+    <true/>
+    <key>ephemeralSession</key>
+    <true/>
+    <key>blockOnCompromisedDevice</key>
+    <true/>
+    <key>clearPasteboardOnBackground</key>
+    <true/>
+    <key>obscureInAppSwitcher</key>
+    <true/>
+</dict>
+</plist>
