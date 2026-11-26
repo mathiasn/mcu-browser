@@ -6,7 +6,7 @@ import Foundation
 /// can relax individual controls per deployment (see `ManagedConfigurationReader`).
 struct BrowserPolicy: Equatable {
     /// Page loaded at launch and when the user taps Home.
-    var homeURL: URL = URL(string: "https://intranet.example.com")!
+    var homeURL: URL = URL(string: "https://www.glenair.com")!
 
     /// Hosts the browser may navigate to. Empty means any host is allowed.
     /// Entries match the host exactly or as a parent domain
